@@ -1,0 +1,43 @@
+# Model checkpoints (16GB+ each, one per task per method/protocol/seed) -- never commit
+checkpoints_*/
+*.pt
+*.bin
+*.safetensors
+
+# Image/text preprocessing cache (large, machine-specific, regenerable)
+_proc_cache/
+data/_proc_cache/
+
+# Raw datasets (large, redistribution/licensing concerns -- document download
+# instructions in README instead of committing the data itself)
+data/
+ScreenSpot-v2/
+ScreenSpot-Pro/
+*.zip
+*.tar
+
+# Logs (verbose, not needed for the released codebase)
+logs/
+*.log
+
+# Backup files created during debugging sessions
+*.bak_pre_decode
+*.bak
+*.tmp*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Local env / secrets (should never exist here, but guard anyway)
+.env
+*.pem
+*_rsa
+*_ed25519
